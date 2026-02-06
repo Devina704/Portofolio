@@ -1,0 +1,77 @@
+# Devina — GitHub Portfolio
+
+## Professional Profile
+I am a student with a strong interest in programming and software development, particularly in **Python programming**, **desktop-based GUI applications**, and **version control using Git and GitHub**.  
+This GitHub portfolio documents my learning journey, academic projects, and practical exercises as part of my continuous improvement in programming skills.
+
+I am motivated to develop clean, structured, and functional code while following basic software development principles such as readability, documentation, and version control.
+
+---
+
+## Technical Skills and Tools
+- Python Programming (Basic to Intermediate)  
+- GUI Development using Tkinter  
+- GUI Development using PySimpleGUI  
+- Git and GitHub for Version Control  
+- Basic Software Design and Documentation  
+- Problem Solving and Logical Thinking  
+
+---
+
+## Academic and Practice Projects
+
+### Parking Management Application (Python Tkinter)
+A desktop-based application developed to simulate a simple parking management system.  
+The application calculates parking fees automatically based on the duration between vehicle entry and exit times.
+
+**Main Features:**
+- Input for vehicle plate number  
+- Time-based parking duration calculation  
+- Automatic parking fee computation  
+- Simple and intuitive graphical user interface  
+
+**Purpose:**  
+This project was created to practice GUI development, event handling, and basic time calculation logic in Python.
+
+Repository: https://github.com/username_kamu/aplikasi-parkir
+
+---
+
+### Turtle Graphics Visualization Projects
+A collection of Python programs created using the Turtle module to produce visual illustrations.  
+These projects focus on improving logic, coordinate systems understanding, and creative problem solving.
+
+**Examples of Visual Outputs:**
+- Indonesian national flag illustration  
+- Sailing ship graphic  
+- Flower field and landscape designs  
+
+**Purpose:**  
+To improve programming logic, creativity, and understanding of graphical programming in Python.
+
+Repository: https://github.com/username_kamu/turtle-graphics
+
+---
+
+## Learning Objectives and Development Goals
+- Strengthen understanding of Python programming fundamentals  
+- Improve skills in building desktop applications  
+- Apply object-oriented programming concepts  
+- Learn best practices in code organization and documentation  
+- Utilize GitHub effectively for project version control  
+
+---
+
+## Academic Relevance
+These projects were developed as part of academic assignments and independent practice.  
+They reflect my ability to follow instructions, solve problems logically, and document work systematically using GitHub.
+
+---
+
+## Contact Information
+GitHub Profile: https://github.com/username_kamu  
+Email: emailkamu@gmail.com  
+
+---
+
+This portfolio will be continuously updated with new projects and improvements as I advance my programming knowledge and technical skills.
